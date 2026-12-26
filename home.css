@@ -73,10 +73,21 @@ a:hover, a:focus-visible { text-decoration: underline; }
 }
 
 article {
+  position: relative;
+  isolation: isolate;
   display: flex;
   gap: 24px;
   align-items: center;
   margin-bottom: 28px;
+}
+
+article.is-hovered::before {
+  content: "";
+  position: absolute;
+  inset: -10px -14px;
+  background: #eff5fb;
+  border-radius: 8px;
+  z-index: -1;
 }
 
 .demo {
