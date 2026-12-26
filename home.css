@@ -28,7 +28,6 @@ header .portrait {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: saturate(1.17) contrast(1.06);
   transform: scale(1.1);
   transform-origin: 50% 32%;
 }
